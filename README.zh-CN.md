@@ -133,6 +133,20 @@ open /Applications/almost.app
 
 ---
 
+## 请我喝杯咖啡
+
+**almost** 基于 MIT 协议完全免费开源。如果它让你的 Mac 菜单栏日常体验更顺手了一点，欢迎随缘请我喝杯咖啡：
+
+- **USDT (TRC20)**：`TGxRzitV26HPjcTXzZCjGjUnGpBnQvGC34`
+
+<details>
+<summary>展开收款二维码（USDT · TRC20）</summary>
+<br>
+<img src="docs/assets/support-usdt-trc20.png" alt="USDT TRC20 收款码" width="180" />
+</details>
+
+---
+
 ## 开源协议
 
 基于 [MIT License](LICENSE) 开源发布。

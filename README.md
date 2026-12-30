@@ -133,6 +133,20 @@ Each module requests only the system permission it needs and degrades safely if 
 
 ---
 
+## Support
+
+**almost** is free and open-source under the MIT License. If it makes your Mac menu bar workflow a bit smoother and you'd like to buy me a coffee:
+
+- **USDT (TRC20)**: `TGxRzitV26HPjcTXzZCjGjUnGpBnQvGC34`
+
+<details>
+<summary>Show QR Code (USDT · TRC20)</summary>
+<br>
+<img src="docs/assets/support-usdt-trc20.png" alt="USDT TRC20 QR Code" width="180" />
+</details>
+
+---
+
 ## License
 
 Released under the [MIT License](LICENSE).
